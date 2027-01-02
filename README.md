@@ -36,7 +36,33 @@ PHP, Laravel, Angular, Python, Express, Redux, MUI, Ant Design, Jest, Cypress, S
 
 ## Experience
 
-Vangwe · Endava · Dynamia · SoftPei Ingeniería y Sistema · Desoft
+**[ROLE] · Vangwe**<br />
+[START] – [END] · [LOCATION]
+
+- Build payment, investment and multi-tenant SaaS platforms with NestJS, React and AWS.
+- Design CI/CD pipelines and cloud infrastructure with GitHub Actions, Docker and Terraform.
+- Tune database queries and indexes to support user growth.
+- [TEAM LED: SIZE AND SCOPE, OR REMOVE]
+
+**[ROLE] · Endava**<br />
+[START] – [END] · [LOCATION]
+
+- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+
+**[ROLE] · Dynamia**<br />
+[START] – [END] · [LOCATION]
+
+- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+
+**[ROLE] · SoftPei Ingeniería y Sistema**<br />
+[START] – [END] · [LOCATION]
+
+- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+
+**[ROLE] · Desoft**<br />
+[START] – [END] · [LOCATION]
+
+- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
 
 ## Education
 
