@@ -36,33 +36,33 @@ PHP, Laravel, Angular, Python, Express, Redux, MUI, Ant Design, Jest, Cypress, S
 
 ## Experience
 
-**[ROLE] · Vangwe**<br />
-[START] – [END] · [LOCATION]
+**Senior Fullstack Engineer · Vangwe**<br />
+Aug 2022 – Present
 
 - Build payment, investment and multi-tenant SaaS platforms with NestJS, React and AWS.
 - Design CI/CD pipelines and cloud infrastructure with GitHub Actions, Docker and Terraform.
 - Tune database queries and indexes to support user growth.
-- [TEAM LED: SIZE AND SCOPE, OR REMOVE]
 
-**[ROLE] · Endava**<br />
-[START] – [END] · [LOCATION]
+**Senior Frontend Developer · Endava**<br />
+Aug 2021 – Jul 2022
 
-- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+- Developed React frontends with React-Bootstrap and Ant Design, tested with React Testing Library, Jest and Cypress.
 
-**[ROLE] · Dynamia**<br />
-[START] – [END] · [LOCATION]
+**Web Developer · Dynamia**<br />
+Feb 2020 – Jul 2021
 
-- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+- Built fullstack web applications with React, Angular, Node.js, Express, PHP/Lumen and MySQL.
+- Developed mobile applications with React Native.
 
-**[ROLE] · SoftPei Ingeniería y Sistema**<br />
-[START] – [END] · [LOCATION]
+**Web Developer · SoftPei Ingeniería y Sistema**<br />
+Jul 2015 – Nov 2019
 
-- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+- Built management systems and web portals with PHP (CodeIgniter, Yii2), WordPress, jQuery, PostgreSQL and MySQL.
 
-**[ROLE] · Desoft**<br />
-[START] – [END] · [LOCATION]
+**Computer Science Specialist · Desoft**<br />
+Sep 2011 – Dec 2015
 
-- [WHAT YOU DID, WITH WHICH TECHNOLOGIES]
+- Implemented and supported ERP systems, including their SQL Server databases.
 
 ## Education
 
