@@ -5,7 +5,7 @@
 
 Montevideo, Uruguay · [LinkedIn](https://www.linkedin.com/in/yubisel/) · [Email](mailto:yubiselv@gmail.com)
 
-Fullstack engineer building web platforms since 2011. I work with TypeScript, NestJS and React on AWS, from data model to deployment pipeline, and have led small development teams.
+Fullstack engineer building software since 2011. I work with TypeScript, NestJS and React on AWS, from data model to deployment pipeline, and have led small development teams.
 
 ## What I do
 
